@@ -2,7 +2,7 @@ certifi==2025.11.12 ; python_version >= "3.9"
 cffi==2.0.0 ; python_version >= "3.9" and platform_python_implementation != "PyPy"
 charset-normalizer==3.4.4 ; python_version >= "3.9"
 colorama==0.4.6 ; python_version >= "3.9" and platform_system == "Windows"
-cryptography==43.0.3 ; python_version >= "3.9"
+cryptography==46.0.7 ; python_version >= "3.9"
 filelock==3.19.1 ; python_version >= "3.9"
 fsspec==2025.10.0 ; python_version >= "3.9"
 hf-xet==1.2.0 ; python_version >= "3.9" and (platform_machine == "x86_64" or platform_machine == "amd64" or platform_machine == "arm64" or platform_machine == "aarch64")
